@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+bin/
+lib/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.so
+*.lib
+
+# Experimental results
+results/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
